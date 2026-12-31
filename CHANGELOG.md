@@ -2,6 +2,9 @@
 
 Each store release, with what was new in it. Releases whose only note was "general bug fixes and stability improvements" are listed by version alone. Dates are when the release went live; from 2.7.1 on, each store is dated separately.
 
+## 2.9.3 (Google Play 2026-12-31)
+General bug fixes and stability improvements.
+
 ## 2.9.2 (Google Play 2026-12-29)
 General bug fixes and stability improvements.
 
